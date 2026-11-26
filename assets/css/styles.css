@@ -62,6 +62,7 @@ img { display: block; max-width: 100%; }
 .home-copy h1 { max-width: 760px; margin: 0; font: 800 clamp(3rem, 6vw, 5.35rem)/.98 var(--display); letter-spacing: -.07em; }
 .home-copy h1 em { color: var(--blue); font-style: normal; }
 .lead { max-width: 680px; margin: 25px 0; color: var(--slate-700); font-size: 1.08rem; }
+.home-context { max-width: 680px; margin: 0 0 24px; color: var(--slate-700); font-size: .95rem; }
 .tech-pills { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; padding: 0; list-style: none; }
 .tech-pills li { padding: 6px 10px; background: var(--blue-soft); color: #285bb9; border: 1px solid #d6e3ff; border-radius: 7px; font-size: .7rem; font-weight: 700; }
 .actions { display: flex; align-items: center; gap: 18px; margin-top: 32px; }
@@ -114,6 +115,17 @@ img { display: block; max-width: 100%; }
 .role-badge { padding: 5px 9px; background: var(--blue-soft); color: var(--blue-dark); border-radius: 6px; font-size: .66rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
 .career-content h3 { margin: 12px 0 7px; font: 800 1.5rem var(--display); letter-spacing: -.035em; }
 .career-content p { margin: 0; color: var(--slate-500); }
+.experience-products { display: grid; gap: 18px; margin-top: 26px; }
+.experience-product { padding: 24px; background: var(--slate-50); border: 1px solid var(--line); border-radius: 14px; }
+.experience-product .overline { margin-bottom: 8px; font-size: .875rem; letter-spacing: .06em; }
+.experience-product h4 { margin: 0 0 12px; font: 800 1.3rem var(--display); }
+.career-content .experience-product > p:not(.overline) { color: var(--slate-700); }
+.contribution-list { display: grid; gap: 10px; margin: 18px 0 0; padding-left: 20px; color: var(--slate-700); }
+.contribution-list li::marker { color: var(--blue); }
+.operations-note { margin-top: 24px; padding-left: 20px; border-left: 3px solid var(--cyan); }
+.operations-note h4 { margin: 0 0 8px; font: 800 1rem var(--display); }
+.career-content .operations-note p { color: var(--slate-700); }
+.operations-note p + p { margin-top: 12px; }
 .responsibilities { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 20px; margin-top: 19px; }
 .responsibilities span { color: var(--slate-700); font-size: .75rem; font-weight: 600; }
 .responsibilities i { color: var(--cyan); }
@@ -207,6 +219,8 @@ img { display: block; max-width: 100%; }
   .impact-list article { grid-template-columns: 80px 1fr; }
   .impact-list strong { font-size: 1.9rem; }
   .responsibilities { grid-template-columns: 1fr; }
+  .career-item { padding: 24px 20px; }
+  .experience-product { padding: 20px 16px; }
   .education-row { grid-template-columns: 1fr; }
   .education-row article { grid-template-columns: 75px 1fr; }
   .product-features { grid-template-columns: 1fr; }
