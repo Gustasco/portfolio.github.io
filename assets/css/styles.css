@@ -152,6 +152,30 @@ img { display: block; max-width: 100%; }
 .stack-card li { padding: 6px 9px; background: var(--slate-100); color: var(--slate-700); border-radius: 6px; font-size: .68rem; font-weight: 700; }
 
 .products-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.projects-showcase { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.showcase-card { min-width: 0; padding: 30px; border: 1px solid #28334a; border-radius: 18px; background: #0d1322; color: #e8ecf5; }
+.showcase-heading { display: flex; align-items: center; gap: 16px; }
+.showcase-icon { display: grid; place-items: center; width: 52px; height: 52px; flex-shrink: 0; border-radius: 13px; background: #b7efd2; color: #10291f; font-size: 1.6rem; }
+.showcase-card .overline { margin: 0 0 4px; color: #b7efd2; font-size: .875rem; letter-spacing: .06em; }
+.showcase-heading h3 { margin: 0; font: 800 1.8rem var(--display); }
+.project-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
+.project-preview { display: block; min-width: 0; overflow: hidden; border: 1px solid #35425b; border-radius: 12px; transition: border-color .2s; }
+.project-preview:hover { border-color: #b7efd2; }
+.project-preview img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; }
+.project-preview span { display: block; padding: 10px 12px; color: #dce3ee; font-size: .875rem; }
+@media (max-width: 420px) { .project-gallery { grid-template-columns: 1fr; } }
+.showcase-repository { display: inline-flex; align-items: center; gap: 8px; margin-top: 24px; padding-block: 10px; color: #b7efd2; font-weight: 700; }
+.showcase-repository:hover { text-decoration: underline; text-underline-offset: 4px; }
+.fintrack-project .showcase-repository { color: #aab4ff; }
+.showcase-card > p { margin: 24px 0; color: #bdc8dc; }
+.showcase-features { display: grid; gap: 10px; margin: 0; padding-left: 20px; color: #dce3ee; }
+.showcase-features li::marker { color: #b7efd2; }
+.fintrack-project { background: #15181e; }
+.fintrack-project .showcase-icon { background: #929fff; color: #151a36; }
+.fintrack-project .overline, .fintrack-project li::marker { color: #aab4ff; }
+.professional-products-title { margin: 42px 0 20px; font: 800 1.3rem var(--display); }
+@media (max-width: 860px) { .projects-showcase { grid-template-columns: 1fr; } }
+@media (max-width: 620px) { .showcase-card { padding: 24px; } }
 .product-card { display: flex; min-height: 445px; padding: 30px; flex-direction: column; background: var(--white); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 10px 35px rgba(7,17,31,.06); }
 .product-card.accent { background: var(--navy-950); color: var(--white); border-color: var(--navy-950); }
 .product-header { display: grid; grid-template-columns: 52px 1fr 42px; align-items: center; gap: 14px; }

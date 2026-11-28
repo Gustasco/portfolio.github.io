@@ -1,5 +1,24 @@
 // Spanish is the source language. Update both this dictionary and the HTML when editing copy.
 const englishCopy = {
+  'Vista general': 'Overview', 'Embudo de ventas': 'Sales pipeline', 'Resumen financiero': 'Financial overview', 'Movimientos': 'Transactions',
+  'Ampliar embudo de NexusCRM': 'Enlarge NexusCRM sales pipeline',
+  'Ampliar resumen de FinTrack': 'Enlarge FinTrack overview',
+  'Ampliar movimientos de FinTrack': 'Enlarge FinTrack transactions',
+  'Embudo de NexusCRM con oportunidades organizadas por etapa comercial': 'NexusCRM pipeline with opportunities organized by sales stage',
+  'Resumen de FinTrack con balance, ingresos, gastos, presupuestos y gráficos': 'FinTrack overview with balance, income, expenses, budgets and charts',
+  'Movimientos de FinTrack con ingresos, gastos, filtros e importación CSV': 'FinTrack transactions with income, expenses, filters and CSV import',
+  'Ver repositorio de NexusCRM': 'View NexusCRM repository',
+  'Ver repositorio de FinTrack': 'View FinTrack repository',
+  'Ampliar captura de NexusCRM': 'Enlarge NexusCRM screenshot',
+  'Panel de NexusCRM con indicadores comerciales, embudo de ventas y oportunidades recientes': 'NexusCRM dashboard with sales metrics, sales pipeline and recent opportunities',
+  'Proyectos destacados': 'Featured projects', 'Software para gestionar mejor.': 'Software for better management.',
+  'CRM, finanzas personales y plataformas inmobiliarias: una selección de mi trabajo.': 'CRM, personal finance and real estate platforms: a selection of my work.',
+  'Gestión comercial': 'Sales management', 'Finanzas personales': 'Personal finance',
+  'CRM para visualizar el estado del negocio, organizar clientes y acompañar cada oportunidad a través del embudo de ventas.': 'CRM to monitor business performance, organize clients and track each opportunity through the sales pipeline.',
+  'Panel de indicadores comerciales': 'Sales metrics dashboard', 'Embudo de ventas por etapas': 'Stage-based sales pipeline', 'Gestión de clientes y equipo': 'Client and team management',
+  'Aplicación de finanzas personales en pesos chilenos para revisar ingresos, gastos y ahorro, organizar presupuestos y entender el flujo de dinero.': 'Personal finance app in Chilean pesos to review income, expenses and savings, organize budgets and understand cash flow.',
+  'Resumen financiero y gráficos': 'Financial overview and charts', 'Registro y búsqueda de movimientos': 'Transaction tracking and search', 'Presupuestos e importación CSV': 'Budgets and CSV imports',
+  'Plataformas desarrolladas en Learning Group': 'Platforms built at Learning Group',
   'Saltar al contenido': 'Skip to content',
   'Inicio': 'Home', 'Perfil': 'Profile', 'Experiencia': 'Experience', 'Productos': 'Products', 'Contacto': 'Contact',
   'Disponible para nuevos desafíos': 'Open to new opportunities',
@@ -60,7 +79,6 @@ const englishCopy = {
   'Plataforma de inversión': 'Investment platform',
   'Plataforma utilizada por aproximadamente 50 brokers para gestionar proyectos, leads, clientes, reservas, stock inmobiliario y cotizaciones PDF. Estuve a cargo de su desarrollo, arquitectura y mantenimiento en producción.': 'Platform used by approximately 50 brokers to manage projects, leads, clients, reservations, property inventory and PDF quotations. I was responsible for its development, architecture and production maintenance.',
   'Portales públicos': 'Public portals', 'Acceder a Yo Inversionista': 'Visit Yo Inversionista',
-  'También he construido': 'I have also built', 'Ver repositorios': 'View repositories',
   'Ir al inicio': 'Go to home', 'Secciones del portfolio': 'Portfolio sections', 'Stack principal': 'Core stack',
   'Correo': 'Email', 'Teléfono': 'Phone', 'Visitar Plusvalía': 'Visit Plusvalía', 'Visitar Yo Inversionista': 'Visit Yo Inversionista',
   'Portfolio de Gustavo Salvador Espinoza Aliste, Software Engineer y Full Stack Developer especializado en React, Django, AWS, Docker y PostgreSQL.': 'Portfolio of Gustavo Salvador Espinoza Aliste, Software Engineer and Full Stack Developer specializing in React, Django, AWS, Docker and PostgreSQL.',
@@ -78,8 +96,8 @@ while (walker.nextNode()) {
 }
 
 const localizedAttributes = [];
-document.querySelectorAll('[aria-label], meta[name="description"], meta[property="og:description"]').forEach((element) => {
-  const attribute = element.tagName === 'META' ? 'content' : 'aria-label';
+document.querySelectorAll('[aria-label], img[alt], meta[name="description"], meta[property="og:description"]').forEach((element) => {
+  const attribute = element.tagName === 'META' ? 'content' : element.tagName === 'IMG' ? 'alt' : 'aria-label';
   const source = element.getAttribute(attribute);
   if (Object.hasOwn(englishCopy, source)) localizedAttributes.push({ element, attribute, source });
 });
